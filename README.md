@@ -24,3 +24,8 @@
 - Kali Linux
 - Nmap Tool
 - VirtualBox (Optional)
+## Practical: Network Scanning Using Nmap 
+## step 1
+- Check Nmap Version
+  
+
