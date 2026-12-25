@@ -25,7 +25,14 @@
 - Nmap Tool
 - VirtualBox (Optional)
 ## Practical: Network Scanning Using Nmap 
-## step 1
-- Check Nmap Version
+## Host Discovery
+-Host Discovery is a process of identifying active devices (computers, laptops, servers) connected to a network.
+It helps network administrators find which devices are currently available and responding.
+
+## Step 1: Confirm basic connectivity (ping)
+-Ping is a network command used to check whether one device can communicate with another device over a network. It sends ICMP Echo Request packets and receives Echo Reply packets.
+Output:
+<img width="960" height="1280" alt="ping" src="https://github.com/user-attachments/assets/943a801a-1079-4020-a8db-a4564205f20d" />
+
   
 
