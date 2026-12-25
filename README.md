@@ -52,6 +52,7 @@ Subnet sweeping is a process of identifying active devices connected to a partic
 <img width="2565" height="846" alt="sudo nmap -sn" src="https://github.com/user-attachments/assets/f38fa1b7-10f3-478a-92f9-37755e613722" />
 
 Steps
+
 1. Start Kali Linux in VMware.
 2. Open the Terminal.
 3. Enter the Nmap command.
