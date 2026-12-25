@@ -26,12 +26,12 @@
 - VirtualBox (Optional)
 ## Practical: Network Scanning Using Nmap 
 ## Host Discovery
--Host Discovery is a process of identifying active devices (computers, laptops, servers) connected to a network.
+- Host Discovery is a process of identifying active devices (computers, laptops, servers) connected to a network.
 It helps network administrators find which devices are currently available and responding.
 
 ## Step 1: Confirm basic connectivity (ping)
--Ping is a network command used to check whether one device can communicate with another device over a network. It sends ICMP Echo Request packets and receives Echo Reply packets.
-# Command:ping 192.168.56.101
+- Ping is a network command used to check whether one device can communicate with another device over a network. It sends ICMP Echo Request packets and receives Echo Reply packets.
+# Command: ping 192.168.56.101
 Output:
 <img width="960" height="1280" alt="ping" src="https://github.com/user-attachments/assets/943a801a-1079-4020-a8db-a4564205f20d" />
 
@@ -46,9 +46,17 @@ Steps:
 
 ## Step 2: Sweep the subnet with Nmap (-sn)
 Subnet sweeping is a process of identifying active devices connected to a particular network using Nmap.
-# Commnad:sudo nmap -sn 192.168.56.101
+# Commnad: sudo nmap -sn 192.168.56.101
 
-#Output:
+# Output:
 <img width="2565" height="846" alt="sudo nmap -sn" src="https://github.com/user-attachments/assets/f38fa1b7-10f3-478a-92f9-37755e613722" />
 
+Steps
+1. Start Kali Linux in VMware.
+2. Open the Terminal.
+3. Enter the Nmap command.
+4. Press Enter.
+5. Wait for the scanning process to complete.
+6. Observe the scan results.
+7. Identify the active IP addresses.
 
