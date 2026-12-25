@@ -33,6 +33,15 @@ It helps network administrators find which devices are currently available and r
 -Ping is a network command used to check whether one device can communicate with another device over a network. It sends ICMP Echo Request packets and receives Echo Reply packets.
 Output:
 <img width="960" height="1280" alt="ping" src="https://github.com/user-attachments/assets/943a801a-1079-4020-a8db-a4564205f20d" />
+-Steps:
+1. Start Kali Linux in VMware.
+2. Open the Terminal.
+3. Type the ping command.
+4. Press Enter.
+5. Wait for four packets to be sent.
+6. Check whether replies are received from the target.
+7. Observe the packet loss and response time.
+   
 
   
 
