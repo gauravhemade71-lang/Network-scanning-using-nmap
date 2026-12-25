@@ -31,9 +31,11 @@ It helps network administrators find which devices are currently available and r
 
 ## Step 1: Confirm basic connectivity (ping)
 -Ping is a network command used to check whether one device can communicate with another device over a network. It sends ICMP Echo Request packets and receives Echo Reply packets.
+# Command
+ping 192.168.56.101
 Output:
 <img width="960" height="1280" alt="ping" src="https://github.com/user-attachments/assets/943a801a-1079-4020-a8db-a4564205f20d" />
--Steps:
+Steps:
 1. Start Kali Linux in VMware.
 2. Open the Terminal.
 3. Type the ping command.
@@ -41,7 +43,12 @@ Output:
 5. Wait for four packets to be sent.
 6. Check whether replies are received from the target.
 7. Observe the packet loss and response time.
-   
 
-  
+## Step 2: Sweep the subnet with Nmap (-sn)
+-Subnet sweeping is a process of identifying active devices connected to a particular network using Nmap.
+# Commnad
+sudo nmap -sn 192.168.56.101
+#output:
+<img width="2565" height="846" alt="sudo nmap -sn" src="https://github.com/user-attachments/assets/f38fa1b7-10f3-478a-92f9-37755e613722" />
+
 
