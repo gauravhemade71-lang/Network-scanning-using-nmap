@@ -134,4 +134,25 @@ Steps
 7. Observe the port states.
 8. Record the scan results.
 
+# 5. Xmas Scan (-sX)
+What it does: Sends a packet with FIN, PSH, and URG flags all set at once — lighting up the packet like a "Christmas tree," which gives the scan its name. Like the FIN scan, it relies on closed ports sending RST and open ports staying silent, so it has the same Windows-related reliability caveat.
+
+## Command: sudo nmap -sX 192.168.56.101
+
+Output:
+
+<img width="3213" height="787" alt="Xmas Scan (-sX)" src="https://github.com/user-attachments/assets/f20f6aac-5bc1-4ae7-8483-604df0d4ec0d" />
+
+Steps
+1. Start Kali Linux.
+2. Open Terminal.
+3. Enter the Nmap command.
+4. Enter the sudo password if requested.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the scan results.
+8. Record the port status.
+
+
+
 
