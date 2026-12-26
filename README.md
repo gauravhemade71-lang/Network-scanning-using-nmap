@@ -78,3 +78,20 @@ Steps
 6. Wait for the scan to complete.
 7. Observe the scan results.
 8. Identify open, closed and filtered ports.
+
+2. SYN Scan (-sS)
+What it does: Also called a "half-open" scan. Sends only the SYN packet; if SYN-ACK comes back, Nmap immediately sends an RST instead of completing the handshake. No full connection is ever established, so it's faster and leaves a lighter footprint in most logs. Requires root/sudo for raw packet crafting.
+
+Command: sudo nmap -sS 192.168.56.101
+Output 
+<img width="3021" height="2045" alt="sudo nmap -sS" src="https://github.com/user-attachments/assets/c7a41434-439a-4b17-9579-1385a7133a76" />
+Steps
+1. Start Kali Linux in VMware.
+2. Start Metasploitable 2.
+3. Open the Kali Linux Terminal.
+4. Enter the command in Terminal.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the port information.
+8. Note the port states shown in the results.
+
