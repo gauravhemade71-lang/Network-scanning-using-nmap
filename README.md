@@ -68,8 +68,8 @@ Steps
 What it does: Completes the full TCP three-way handshake (SYN → SYN-ACK → ACK) for every port. This is the only scan type that doesn't need raw socket access, so it works without root/sudo — but it's the easiest to detect, since the full connection is logged by the target's OS and most applications.
 ## Command: sudo nmap -sT 192.168.56.101
 <img width="2635" height="2155" alt="TCP Connect Scan" src="https://github.com/user-attachments/assets/1ff4c2df-90a0-4ef4-952a-390f13c74c56" />
-Steps
 
+Steps
 1. Start Kali Linux in VMware.
 2. Open the Terminal.
 3. Make sure Metasploitable 2 is running.
@@ -82,8 +82,9 @@ Steps
 2. SYN Scan (-sS)
 What it does: Also called a "half-open" scan. Sends only the SYN packet; if SYN-ACK comes back, Nmap immediately sends an RST instead of completing the handshake. No full connection is ever established, so it's faster and leaves a lighter footprint in most logs. Requires root/sudo for raw packet crafting.
 
-Command: sudo nmap -sS 192.168.56.101
-Output 
+## Command: sudo nmap -sS 192.168.56.101
+
+# Output 
 <img width="3021" height="2045" alt="sudo nmap -sS" src="https://github.com/user-attachments/assets/c7a41434-439a-4b17-9579-1385a7133a76" />
 Steps
 1. Start Kali Linux in VMware.
@@ -95,3 +96,20 @@ Steps
 7. Observe the port information.
 8. Note the port states shown in the results.
 
+3. UDP Scan (-sU)
+What it does: UDP has no handshake, so Nmap can't confirm "open" the way it does with TCP. It sends a UDP packet; if it gets an ICMP "port unreachable" message back, the port is closed. If there's no response at all, Nmap reports open|filtered — it genuinely can't tell whether the port is open or a firewall is silently dropping the probe. This makes UDP scanning inherently slower and less certain than TCP scanning.
+
+## Command:sudo nmap -sU -p 53 192.168.56.101
+
+# Output
+<img width="2716" height="856" alt="sudo nmap -sU -p" src="https://github.com/user-attachments/assets/263ed203-696a-4982-b3c4-9c34083a53bd" />
+
+Steps
+1. Start Kali Linux in VMware.
+2. Start Metasploitable 2.
+3. Open Kali Linux Terminal.
+4. Enter the UDP scan command.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the UDP port states.
+8. Record the results.
