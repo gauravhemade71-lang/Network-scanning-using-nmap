@@ -114,3 +114,24 @@ Steps
 6. Wait for the scan to complete.
 7. Observe the UDP port states.
 8. Record the results.
+
+# 4. FIN Scan (-sF)
+What it does: Sends a packet with only the FIN flag set, which is a packet that shouldn't arrive outside of an existing connection. Per the TCP spec, a closed port should respond with RST, while an open port should silently ignore it. This behavior can sometimes slip past simple firewalls or packet filters that only look for SYN packets.
+
+## Command: sudo nmap -sF 192.168.56.101
+
+Output:
+
+<img width="3001" height="857" alt="FIN Scan (`-sF`)" src="https://github.com/user-attachments/assets/6eb9d596-3462-471f-822c-4e26c40d1f60" />
+
+Steps
+1. Start Kali Linux in VMware.
+2. Start Metasploitable 2.
+3. Open Kali Linux Terminal.
+4. Enter the FIN Scan command.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the port states.
+8. Record the scan results.
+
+
