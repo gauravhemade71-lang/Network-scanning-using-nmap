@@ -153,6 +153,83 @@ Steps
 7. Observe the scan results.
 8. Record the port status.
 
+##  Service & Version Detection
+Knowing a port is "open" only gets you so far. A port labeled ftp could be running dozens of different FTP server implementations, from a fully patched modern build to something a decade old with a known public exploit. Service and version detection is the step that turns a bare port list into something actually actionable.
 
+# What -sV does
+Once Nmap has found an open port, -sV sends it a series of probes and compares the response — banners, protocol handshakes, specific quirks in how the service replies — against a large database of known service signatures. Instead of just guessing a service from the port number (which is just a convention, not a guarantee), it tries to confirm what's actually running and which version.
+
+# Command: sudo nmap -sV 192.168.56.101
+
+# Output:
+<img width="3213" height="1975" alt="-sV" src="https://github.com/user-attachments/assets/818c6906-d665-42f9-9d96-a95bd6ccbd05" />
+
+Steps
+1. Start Kali Linux.
+2. Start Metasploitable 2.
+3. Open Terminal in Kali Linux.
+4. Enter the Nmap command.
+5. Press Enter.
+6. Wait for scanning to complete.
+7. Observe the open ports.
+8. Check service names and version numbers.
+
+##  — OS Detection
+OS Detection is a technique used to identify the operating system running on a target machine. Nmap uses TCP/IP fingerprinting to estimate the operating system.
+
+# Command: sudo nmap -O 192.168.56.101
+
+# Output
+<img width="3213" height="1984" alt="— OS Detection" src="https://github.com/user-attachments/assets/1db7123c-a9a3-400d-af48-f4a9aa7daf62" />
+
+Steps
+1. Start Kali Linux in VMware.
+2. Start Metasploitable 2.
+3. Open Terminal in Kali Linux.
+4. Enter the Nmap command.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the scan results.
+8. Check the detected operating system.
+
+## — NSE Scripts
+NSE (Nmap Scripting Engine) lets Nmap run extra scripts against a target beyond just checking ports. The vuln category specifically checks for known vulnerabilities — and since I already found two suspicious services in section 04 (vsftpd 2.3.4 and UnrealIRCd), this is where I actually test whether those are really exploitable.
+
+# Command: sudo nmap --script vuln -p 21,6667 192.168.56.101
+
+# Output
+<img width="3098" height="1467" alt="— NSE Scripts" src="https://github.com/user-attachments/assets/bf8bebb4-3f40-4ee4-b9d5-ae9697b31f9b" />
+
+Steps
+1. Start Kali Linux in VMware.
+2. Start Metasploitable 2.
+3. Open Terminal in Kali Linux.
+4. Enter the Nmap command.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the script results.
+8. Note the additional service information
+
+## — Timing & Evasion
+What timing templates do
+Nmap has six timing templates, -T0 (slowest/sneakiest) through -T5 (fastest/most aggressive). They control how long Nmap waits between probes and how many it sends in parallel. A faster scan finishes quicker but is easier to notice in logs or by an intrusion detection system; a slower scan is quieter but takes much longer.
+To actually see the difference, I ran the same scan on the same 3 ports twice — once fast, once slow.
+
+# Commands: 
+sudo nmap -T4 -p 21,22,80 192.168.56.101
+sudo nmap -T1 -p 21,22,80 192.168.56.101
+
+# Output
+<img width="3213" height="1797" alt="— Timing   Evasion" src="https://github.com/user-attachments/assets/c70b7f54-56f9-4dea-99c8-10f14fa8c461" />
+
+Steps
+1. Start Kali Linux in VMware.
+2. Start Metasploitable 2.
+3. Open Terminal.
+4. Enter the Nmap timing command.
+5. Press Enter.
+6. Wait for scanning to complete.
+7. Observe the scanning time.
+8. Compare the results of different timing options.
 
 
