@@ -61,3 +61,19 @@ Steps
 6. Observe the scan results.
 7. Identify the active IP addresses.
 
+## Port Scanning Techniques
+- This section covers five core scan types, each sending a different combination of TCP flags (or no flags, for UDP) and drawing a conclusion from how the target responds. All scans below were run from Kali Linux against Metasploitable 2 on an isolated lab network.
+
+1. TCP Connect Scan (-sT)
+What it does: Completes the full TCP three-way handshake (SYN → SYN-ACK → ACK) for every port. This is the only scan type that doesn't need raw socket access, so it works without root/sudo — but it's the easiest to detect, since the full connection is logged by the target's OS and most applications.
+## Command: sudo nmap -sT 192.168.56.101
+<img width="2635" height="2155" alt="TCP Connect Scan" src="https://github.com/user-attachments/assets/1ff4c2df-90a0-4ef4-952a-390f13c74c56" />
+Steps
+1. Start Kali Linux in VMware.
+2. Open the Terminal.
+3. Make sure Metasploitable 2 is running.
+4. Enter the Nmap command.
+5. Press Enter.
+6. Wait for the scan to complete.
+7. Observe the scan results.
+8. Identify open, closed and filtered ports.
