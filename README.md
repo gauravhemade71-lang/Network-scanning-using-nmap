@@ -1,4 +1,4 @@
-# Network-scanning-using-nmap
+## Network-scanning-using-nmap
 
 ## Introduction
 - Nmap stands for Network Mapper. It is an open-source network scanning tool used for network discovery and security auditing.
@@ -29,7 +29,7 @@
 - Host Discovery is a process of identifying active devices (computers, laptops, servers) connected to a network.
 It helps network administrators find which devices are currently available and responding.
 
-## Step 1: Confirm basic connectivity (ping)
+# Step 1: Confirm basic connectivity (ping)
 - Ping is a network command used to check whether one device can communicate with another device over a network. It sends ICMP Echo Request packets and receives Echo Reply packets.
 # Command: ping 192.168.56.101
 Output:
@@ -44,7 +44,7 @@ Steps:
 6. Check whether replies are received from the target.
 7. Observe the packet loss and response time.
 
-## Step 2: Sweep the subnet with Nmap (-sn)
+# Step 2: Sweep the subnet with Nmap (-sn)
 Subnet sweeping is a process of identifying active devices connected to a particular network using Nmap.
 # Commnad: sudo nmap -sn 192.168.56.101
 
@@ -82,7 +82,7 @@ Steps
 # 2. SYN Scan (-sS)
 What it does: Also called a "half-open" scan. Sends only the SYN packet; if SYN-ACK comes back, Nmap immediately sends an RST instead of completing the handshake. No full connection is ever established, so it's faster and leaves a lighter footprint in most logs. Requires root/sudo for raw packet crafting.
 
-## Command: sudo nmap -sS 192.168.56.101
+# Command: sudo nmap -sS 192.168.56.101
 
 # Output 
 <img width="3021" height="2045" alt="sudo nmap -sS" src="https://github.com/user-attachments/assets/c7a41434-439a-4b17-9579-1385a7133a76" />
@@ -100,7 +100,7 @@ Steps
 # 3. UDP Scan (-sU)
 What it does: UDP has no handshake, so Nmap can't confirm "open" the way it does with TCP. It sends a UDP packet; if it gets an ICMP "port unreachable" message back, the port is closed. If there's no response at all, Nmap reports open|filtered — it genuinely can't tell whether the port is open or a firewall is silently dropping the probe. This makes UDP scanning inherently slower and less certain than TCP scanning.
 
-## Command:sudo nmap -sU -p 53 192.168.56.101
+# Command:sudo nmap -sU -p 53 192.168.56.101
 
 # Output
 <img width="2716" height="856" alt="sudo nmap -sU -p" src="https://github.com/user-attachments/assets/263ed203-696a-4982-b3c4-9c34083a53bd" />
@@ -118,7 +118,7 @@ Steps
 # 4. FIN Scan (-sF)
 What it does: Sends a packet with only the FIN flag set, which is a packet that shouldn't arrive outside of an existing connection. Per the TCP spec, a closed port should respond with RST, while an open port should silently ignore it. This behavior can sometimes slip past simple firewalls or packet filters that only look for SYN packets.
 
-## Command: sudo nmap -sF 192.168.56.101
+# Command: sudo nmap -sF 192.168.56.101
 
 Output:
 
@@ -137,7 +137,7 @@ Steps
 # 5. Xmas Scan (-sX)
 What it does: Sends a packet with FIN, PSH, and URG flags all set at once — lighting up the packet like a "Christmas tree," which gives the scan its name. Like the FIN scan, it relies on closed ports sending RST and open ports staying silent, so it has the same Windows-related reliability caveat.
 
-## Command: sudo nmap -sX 192.168.56.101
+# Command: sudo nmap -sX 192.168.56.101
 
 Output:
 
@@ -230,6 +230,10 @@ Steps
 5. Press Enter.
 6. Wait for scanning to complete.
 7. Observe the scanning time.
-8. Compare the results of different timing options.
 
+##  — Full Workflow Example
+Every earlier section in this project looked at one technique in isolation — just host discovery, just port scanning, just service detection, and so on. In a real assessment you wouldn't run these one at a time with long pauses in between; you'd combine them into one comprehensive scan. This section does exactly that: one single command covering SYN scanning, service/version detection, OS detection, and the full vulnerability script set, run against all the interesting ports I'd already found across sections 02–06.
 
+# sudo nmap -sS -sV -O --script vuln -p 21,22,23,53,80,139,445,1524,3306,5432,6667,8180 192.168.56.101
+
+# Output
