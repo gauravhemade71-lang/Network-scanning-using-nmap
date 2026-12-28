@@ -122,7 +122,7 @@ What it does: Sends a packet with only the FIN flag set, which is a packet that 
 
 # Command: sudo nmap -sF 192.168.56.101
 
-Output:
+# Output:
 
 <img width="3001" height="857" alt="FIN Scan (`-sF`)" src="https://github.com/user-attachments/assets/6eb9d596-3462-471f-822c-4e26c40d1f60" />
 
@@ -141,7 +141,7 @@ What it does: Sends a packet with FIN, PSH, and URG flags all set at once — li
 
 # Command: sudo nmap -sX 192.168.56.101
 
-Output:
+# Output:
 
 <img width="3213" height="787" alt="Xmas Scan (-sX)" src="https://github.com/user-attachments/assets/f20f6aac-5bc1-4ae7-8483-604df0d4ec0d" />
 
