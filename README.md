@@ -69,6 +69,8 @@ Steps
 # 1. TCP Connect Scan (-sT)
 What it does: Completes the full TCP three-way handshake (SYN → SYN-ACK → ACK) for every port. This is the only scan type that doesn't need raw socket access, so it works without root/sudo — but it's the easiest to detect, since the full connection is logged by the target's OS and most applications.
 ## Command: sudo nmap -sT 192.168.56.101
+
+# Output:
 <img width="2635" height="2155" alt="TCP Connect Scan" src="https://github.com/user-attachments/assets/1ff4c2df-90a0-4ef4-952a-390f13c74c56" />
 
 Steps
@@ -181,7 +183,7 @@ OS Detection is a technique used to identify the operating system running on a t
 
 # Command: sudo nmap -O 192.168.56.101
 
-# Output
+# Output:
 <img width="3213" height="1984" alt="— OS Detection" src="https://github.com/user-attachments/assets/1db7123c-a9a3-400d-af48-f4a9aa7daf62" />
 
 Steps
@@ -199,7 +201,7 @@ NSE (Nmap Scripting Engine) lets Nmap run extra scripts against a target beyond 
 
 # Command: sudo nmap --script vuln -p 21,6667 192.168.56.101
 
-# Output
+# Output:
 <img width="3098" height="1467" alt="— NSE Scripts" src="https://github.com/user-attachments/assets/bf8bebb4-3f40-4ee4-b9d5-ae9697b31f9b" />
 
 Steps
@@ -221,7 +223,7 @@ To actually see the difference, I ran the same scan on the same 3 ports twice �
 sudo nmap -T4 -p 21,22,80 192.168.56.101
 sudo nmap -T1 -p 21,22,80 192.168.56.101
 
-# Output
+# Output:
 <img width="3213" height="1797" alt="— Timing   Evasion" src="https://github.com/user-attachments/assets/c70b7f54-56f9-4dea-99c8-10f14fa8c461" />
 
 Steps
@@ -238,4 +240,4 @@ Every earlier section in this project looked at one technique in isolation — j
 
 # sudo nmap -sS -sV -O --script vuln -p 21,22,23,53,80,139,445,1524,3306,5432,6667,8180 192.168.56.101
 
-# Output
+# Output:
