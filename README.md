@@ -18,16 +18,16 @@ Machine	Role	IP
 
 ## Contents
 Nmap Basics
-1.Host Discovery
-2.Port Scanning Techniques
-3.Service & Version Detection
-4.OS Detection
-5.NSE Scripts
-6.Timing & Evasion
-7.Output Formats
-8.Full Workflow Example
-9.Packet-Level Analysis (Wireshark)
-
+- 1.Host Discovery
+- 2.Port Scanning Techniques
+-3.Service & Version Detection
+- 4.OS Detection
+- 5.NSE Scripts
+- 6.Timing & Evasion
+- 7.Output Formats
+- 8.Full Workflow Example
+- 9.Packet-Level Analysis (Wireshark)
+  
 ## Objectives
 - To understand the basics of network scanning.
 - To learn how to use Nmap.
