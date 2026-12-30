@@ -11,8 +11,10 @@ Attacker machine: Kali Linux (VirtualBox/VMware)
 Target machine: Metasploitable 2
 Network: Host-only / isolated NAT network — no scanning of systems outside this lab without explicit permission
 Machine	Role	IP
-Kali Linux	Attacker	192.168.170.128
-Metasploitable 2	Target	192.168.170..129
+
+- 1.Kali Linux	Attacker	192.168.170.128
+
+- 2.Metasploitable 2	Target	192.168.170..129
 
 ## Contents
 Nmap Basics
