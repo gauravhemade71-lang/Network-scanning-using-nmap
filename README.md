@@ -257,9 +257,6 @@ Steps
 6. Wait for scanning to complete.
 7. Observe the scanning time.
 
-##  — Full Workflow Example
-Every earlier section in this project looked at one technique in isolation — just host discovery, just port scanning, just service detection, and so on. In a real assessment you wouldn't run these one at a time with long pauses in between; you'd combine them into one comprehensive scan. This section does exactly that: one single command covering SYN scanning, service/version detection, OS detection, and the full vulnerability script set, run against all the interesting ports I'd already found across sections 02–06.
+## Author
 
-# sudo nmap -sS -sV -O --script vuln -p 21,22,23,53,80,139,445,1524,3306,5432,6667,8180 192.168.56.101
-
-# Output:
+# Gaurav Hemade — Cybersecurity Student | Currently Learning Ethical Hacking, Linux, Networking, Nmap & Penetration Testing. Exploring the world of Cybersecurity and building my skills for a future career in Information Security.
