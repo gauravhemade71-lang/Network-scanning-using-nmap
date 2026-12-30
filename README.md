@@ -258,5 +258,4 @@ Steps
 7. Observe the scanning time.
 
 ## Author
-
-# Gaurav Hemade — Cybersecurity Student | Currently Learning Ethical Hacking, Linux, Networking, Nmap & Penetration Testing. Exploring the world of Cybersecurity and building my skills for a future career in Information Security.
+Gaurav Hemade — Cybersecurity Student | Currently Learning Ethical Hacking, Linux, Networking, Nmap & Penetration Testing. Exploring the world of Cybersecurity and building my skills for a future career in Information Security.
