@@ -6,6 +6,26 @@
 ## Aim
 - To perform network scanning using Nmap and identify active hosts, open ports and running services in a computer network.
 
+## Lab setup
+Attacker machine: Kali Linux (VirtualBox/VMware)
+Target machine: Metasploitable 2
+Network: Host-only / isolated NAT network — no scanning of systems outside this lab without explicit permission
+Machine	Role	IP
+Kali Linux	Attacker	192.168.170.128
+Metasploitable 2	Target	192.168.170..129
+
+## Contents
+Nmap Basics
+1.Host Discovery
+2.Port Scanning Techniques
+3.Service & Version Detection
+4.OS Detection
+5.NSE Scripts
+6.Timing & Evasion
+7.Output Formats
+8.Full Workflow Example
+9.Packet-Level Analysis (Wireshark)
+
 ## Objectives
 - To understand the basics of network scanning.
 - To learn how to use Nmap.
